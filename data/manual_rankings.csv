@@ -1,0 +1,7 @@
+candidate_name,file_name,manual_rank,manual_reason
+Alice Chen,alice_chen.txt,1,Strongest fit: SQL Excel Python Power BI data cleaning stakeholder communication and quantified impact.
+Carla Patel,carla_patel.txt,2,Strong fit: SQL Tableau data cleaning reports and stakeholder context but less quantified impact than Alice.
+Brian Davis,brian_davis.txt,3,Moderate fit: strong Excel finance reporting and communication but missing SQL/Python/dashboard evidence.
+Emma Wilson,emma_wilson.txt,4,Technical fit: Python and data cleaning but weaker business communication and no SQL/BI tool.
+Daniel Kim,daniel_kim.txt,5,Transferable communication and analytics exposure but lacks core technical skills.
+Frank Liu,frank_liu.txt,6,Limited fit: only basic Excel and general customer service experience.

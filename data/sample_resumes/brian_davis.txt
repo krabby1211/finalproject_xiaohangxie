@@ -1,0 +1,17 @@
+Brian Davis
+Email: synthetic@example.com
+
+Education
+B.A. in Economics, 2026
+
+Experience
+Finance Intern, Local Credit Union
+- Updated daily bond price and interest-rate spreadsheets in Excel.
+- Prepared weekly reports for a supervisor and checked data accuracy across multiple sources.
+- Participated in a small bidding analysis project and summarized market trends for the team.
+
+Campus Project
+- Used Excel charts and basic statistics to analyze spending patterns for a student organization.
+
+Skills
+Excel, financial analysis, reporting, statistics, presentation, teamwork

@@ -1,0 +1,14 @@
+Emma Wilson
+Email: synthetic@example.com
+
+Education
+B.S. in Computer Science, 2026
+
+Project Experience
+Inventory Forecasting App
+- Built a Python app that processed CSV files and generated demand forecasts.
+- Used pandas for data cleaning and created charts to show monthly trends.
+- Project was technical but did not include business stakeholder reporting.
+
+Skills
+Python, pandas, statistics, Git, data cleaning, visualization

@@ -1,0 +1,3 @@
+Entry-Level Data Analyst
+
+We are hiring an entry-level Data Analyst to support business reporting and decision-making. The role requires strong Excel skills, basic SQL, comfort with Python or another analytics tool, and the ability to clean data, build dashboards, summarize trends, and communicate insights to non-technical stakeholders. Internship, class project, finance, marketing analytics, operations, or business analysis experience is preferred. The candidate should be detail-oriented, collaborative, and able to explain findings clearly.

@@ -1,0 +1,14 @@
+Carla Patel
+Email: synthetic@example.com
+
+Education
+B.S. in Information Systems, 2026
+
+Experience
+Business Intelligence Project Assistant, University Lab
+- Queried student engagement data using SQL and created Tableau dashboards for faculty review.
+- Cleaned survey data and documented missing values before analysis.
+- Wrote short reports explaining trends and limitations of the data.
+
+Skills
+SQL, Tableau, Excel, data visualization, data cleaning, stakeholder communication

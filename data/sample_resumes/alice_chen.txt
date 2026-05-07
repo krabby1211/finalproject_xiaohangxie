@@ -1,0 +1,18 @@
+Alice Chen
+Email: synthetic@example.com
+
+Education
+B.S. in Business Analytics, 2026
+
+Experience
+Data Analyst Intern, Bright Retail Group
+- Used SQL to pull weekly sales data from internal databases and cleaned 15,000+ rows in Excel and Python pandas.
+- Built a Power BI dashboard to track regional sales, product returns, and campaign performance.
+- Presented findings to marketing and operations stakeholders; recommendations helped reduce manual reporting time by 20%.
+
+Projects
+Customer Churn Class Project
+- Built a logistic regression model in Python and explained results in a final presentation.
+
+Skills
+SQL, Excel PivotTables, Python, pandas, Power BI, dashboard design, data cleaning, communication

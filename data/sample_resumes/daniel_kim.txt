@@ -1,0 +1,14 @@
+Daniel Kim
+Email: synthetic@example.com
+
+Education
+B.A. in Communication, 2026
+
+Experience
+Social Media Coordinator, Campus Recreation
+- Managed Instagram content calendar and wrote weekly engagement summaries.
+- Coordinated with student staff to promote events.
+- Used platform analytics to identify popular post types but did not work with SQL or Python.
+
+Skills
+Writing, communication, teamwork, social media analytics, presentation
